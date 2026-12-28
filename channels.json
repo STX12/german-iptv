@@ -1,0 +1,941 @@
+{
+  "channels": [
+    {
+      "title": "Das Erste HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "DasErste.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/960px-ARD_Dachmarke_2014.svg.png",
+      "match": [
+        "^das erste\\b",
+        "^ard\\b"
+      ],
+      "urls": [
+        "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8",
+        "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8"
+      ]
+    },
+    {
+      "title": "ZDF HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "ZDF.de",
+      "logo": "https://i.imgur.com/rtLb6m9.png",
+      "match": [
+        "^zdf\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8",
+        "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8"
+      ]
+    },
+    {
+      "title": "ZDFinfo HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "ZDFinfo.de",
+      "logo": "https://i.imgur.com/vtq1IWp.png",
+      "match": [
+        "^zdf\\s*info\\b",
+        "^zdfinfo\\b"
+      ],
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8",
+        "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8"
+      ]
+    },
+    {
+      "title": "ZDFneo HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "ZDFneo.de",
+      "logo": "https://i.imgur.com/1JIIGgL.png",
+      "match": [
+        "^zdf\\s*neo\\b",
+        "^zdfneo\\b"
+      ],
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8",
+        "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8"
+      ]
+    },
+    {
+      "title": "3sat HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "3sat.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png",
+      "match": [
+        "^3sat\\b",
+        "^3 sat\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8",
+        "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/3sat/live.livx/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "ARTE HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "arte.de",
+      "logo": "https://i.imgur.com/ecXMjNl.png",
+      "match": [
+        "^arte\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8",
+        "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte/live.livx/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "ARD-alpha HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "ARDalpha.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
+      "match": [
+        "^ard[-\\s]*alpha\\b"
+      ],
+      "urls": [
+        "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+      ]
+    },
+    {
+      "title": "ONE HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "ONE.de",
+      "logo": "",
+      "match": [
+        "^one\\b",
+        "^ard one\\b"
+      ],
+      "urls": [
+        "https://mcdn-one.ard.de/ardone/hls/master.m3u8"
+      ]
+    },
+    {
+      "title": "Phoenix HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "Phoenix.de",
+      "logo": "",
+      "match": [
+        "^phoenix\\b"
+      ],
+      "urls": [
+        "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8"
+      ]
+    },
+    {
+      "title": "tagesschau24 HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "tagesschau24.de",
+      "logo": "https://i.imgur.com/LH0Gctv.png",
+      "match": [
+        "^tagesschau\\s*24\\b"
+      ],
+      "urls": [
+        "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
+      ]
+    },
+    {
+      "title": "KiKA HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "KiKA.de",
+      "logo": "https://i.imgur.com/vZdNp5S.png",
+      "match": [
+        "^kika\\b"
+      ],
+      "urls": [
+        "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
+        "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/kika/live.livx/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "WDR Fernsehen HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "WDR.de",
+      "logo": "",
+      "match": [
+        "^wdr\\b"
+      ],
+      "urls": [
+        "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
+      ]
+    },
+    {
+      "title": "NDR Fernsehen HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "NDR.de",
+      "logo": "",
+      "match": [
+        "^ndr\\b"
+      ],
+      "urls": [
+        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8",
+        "https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8"
+      ]
+    },
+    {
+      "title": "BR Fernsehen HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "BR.de",
+      "logo": "",
+      "match": [
+        "^br fernsehen\\b"
+      ],
+      "urls": [
+        "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+        "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+      ]
+    },
+    {
+      "title": "hr-fernsehen HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "HR.de",
+      "logo": "",
+      "match": [
+        "^hr[-\\s]*fernsehen\\b"
+      ],
+      "urls": [
+        "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8",
+        "https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8"
+      ]
+    },
+    {
+      "title": "MDR Fernsehen HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "MDR.de",
+      "logo": "",
+      "match": [
+        "^mdr\\b"
+      ],
+      "urls": [
+        "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8",
+        "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/master.m3u8",
+        "https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/master.m3u8"
+      ]
+    },
+    {
+      "title": "rbb Fernsehen HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "RBB.de",
+      "logo": "",
+      "match": [
+        "^rbb\\b"
+      ],
+      "urls": [
+        "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8",
+        "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8"
+      ]
+    },
+    {
+      "title": "SWR Fernsehen HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "SWR.de",
+      "logo": "",
+      "match": [
+        "^swr\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8",
+        "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8",
+        "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8"
+      ]
+    },
+    {
+      "title": "SR Fernsehen HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "SR.de",
+      "logo": "",
+      "match": [
+        "^sr fernsehen\\b"
+      ],
+      "urls": [
+        "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8"
+      ]
+    },
+    {
+      "title": "Radio Bremen TV HD",
+      "group": "DE • Öffentlich-rechtlich",
+      "tvg_id": "RadioBremen.de",
+      "logo": "",
+      "match": [
+        "^radio bremen\\b"
+      ],
+      "urls": [
+        "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8"
+      ]
+    },
+    {
+      "title": "RTL HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "RTL.de",
+      "logo": "https://i.imgur.com/94K94k2.png",
+      "match": [
+        "^rtl(?:\\s*(?:hd|sd))?\\b(?!\\s*(?:zwei|2|nitro|super|up|living|crime|passion))"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "RTL Zwei HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "RTLZwei.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png",
+      "match": [
+        "^rtl\\s*zwei\\b",
+        "^rtl2\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "VOX HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "VOX.de",
+      "logo": "https://i.imgur.com/QPcmfZb.png",
+      "match": [
+        "^vox\\b(?!\\s*up)"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "ProSieben HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "ProSieben.de",
+      "logo": "https://i.imgur.com/zZOk3nh.png",
+      "match": [
+        "^prosieben\\b",
+        "^pro\\s*7\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "SAT.1 HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "SAT1.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Neues_Sat._1_Logo_transparent.png/960px-Neues_Sat._1_Logo_transparent.png",
+      "match": [
+        "^sat\\.?1(?!\\s*gold)\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_sat_eins_tizen/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Kabel Eins HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "kabeleins.de",
+      "logo": "https://i.imgur.com/6pulSHZ.png",
+      "match": [
+        "^kabel\\s*(?:eins|1)\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "sixx HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "sixx.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png",
+      "match": [
+        "^sixx\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Nitro HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "Nitro.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png",
+      "match": [
+        "^rtl\\s*nitro\\b",
+        "^nitro\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "SAT.1 Gold HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "SAT1Gold.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png",
+      "match": [
+        "^sat\\.?1\\s*gold\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8",
+        "https://s5.hopslan.com/SAT1GOLD0/index.m3u8"
+      ]
+    },
+    {
+      "title": "Super RTL HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "SuperRTL.de",
+      "logo": "",
+      "match": [
+        "^super\\s*rtl\\b",
+        "^rtl\\s*super\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "TELE 5",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "TELE5.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png",
+      "match": [
+        "^tele\\s*5\\b"
+      ],
+      "urls": [
+        "https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8"
+      ],
+      "opts": {
+        "https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8": [
+          "http-referrer=https://w1.hopslan.com/",
+          "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ]
+      }
+    },
+    {
+      "title": "Sport1 HD",
+      "group": "DE • Sport",
+      "tvg_id": "Sport1.de",
+      "logo": "https://i.imgur.com/Tsjt7v9.png",
+      "match": [
+        "^sport\\s*1\\b"
+      ],
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "n-tv HD",
+      "group": "DE • Nachrichten",
+      "tvg_id": "ntv.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png",
+      "match": [
+        "^n[-\\s]*tv\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "WELT HD",
+      "group": "DE • Nachrichten",
+      "tvg_id": "WELT.de",
+      "logo": "https://i.imgur.com/s4TZoxx.png",
+      "match": [
+        "^welt\\b",
+        "^n24\\b"
+      ],
+      "urls": [
+        "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8",
+        "https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8",
+        "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8"
+      ],
+      "opts": {
+        "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8": [
+          "http-referrer=https://s5.hopslan.com",
+          "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ]
+      }
+    },
+    {
+      "title": "N24 Doku HD",
+      "group": "DE • Doku & Wissen",
+      "tvg_id": "N24Doku.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/N24Doku.svg/960px-N24Doku.svg.png",
+      "match": [
+        "^n24\\s*doku\\b"
+      ],
+      "urls": [
+        "https://w-n24doku2weltcms.akamaized.net/hls/live/2106400/N24Doku-SES/master.m3u8"
+      ]
+    },
+    {
+      "title": "Syfy HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "Syfy.de",
+      "logo": "",
+      "match": [
+        "^syfy\\b"
+      ],
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "AXN Black HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "AXNBlack.de",
+      "logo": "https://i.imgur.com/Peo1QiZ.png",
+      "match": [
+        "^axn\\s*black\\b"
+      ],
+      "urls": [
+        "http://46.244.99.71:8181/stream/35/index.m3u8"
+      ],
+      "opts": {
+        "http://46.244.99.71:8181/stream/35/index.m3u8": [
+          "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        ]
+      }
+    },
+    {
+      "title": "AXN White HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "AXNWhite.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg",
+      "match": [
+        "^axn\\s*white\\b"
+      ],
+      "urls": [
+        "http://46.244.99.71:8181/stream/50/index.m3u8"
+      ],
+      "opts": {
+        "http://46.244.99.71:8181/stream/50/index.m3u8": [
+          "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        ]
+      }
+    },
+    {
+      "title": "Comedy Central",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "ComedyCentral.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+      "match": [
+        "^comedy\\s*central\\b"
+      ],
+      "urls": [
+        "https://ma.anixa.tv/clips/stream/comedy_central/playlist.php"
+      ]
+    },
+    {
+      "title": "Nickelodeon HD",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "Nickelodeon.de",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "match": [
+        "^nickelodeon\\b"
+      ],
+      "urls": [
+        "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php"
+      ]
+    },
+    {
+      "title": "MTV",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "MTV.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "match": [
+        "^mtv\\b"
+      ],
+      "urls": [
+        "https://ma.anixa.tv/clips/stream/mtv/playlist.php"
+      ]
+    },
+    {
+      "title": "HGTV",
+      "group": "DE • Privat & Unterhaltung",
+      "tvg_id": "HGTV.de",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png",
+      "match": [
+        "^hgtv\\b"
+      ],
+      "urls": [
+        "http://46.244.99.71:8181/stream/18/index.m3u8"
+      ]
+    },
+    {
+      "title": "Autentic History",
+      "group": "DE • Doku & Wissen",
+      "tvg_id": "AutenticHistory.de",
+      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png",
+      "match": [
+        "^autentic\\s*history\\b"
+      ],
+      "urls": [
+        "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Autentic Travel",
+      "group": "DE • Doku & Wissen",
+      "tvg_id": "AutenticTravel.de",
+      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png",
+      "match": [
+        "^autentic\\s*travel\\b"
+      ],
+      "urls": [
+        "https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Adventure Earth",
+      "group": "DE • Doku & Wissen",
+      "tvg_id": "AdventureEarth.de",
+      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png",
+      "match": [
+        "^adventure\\s*earth\\b"
+      ],
+      "urls": [
+        "https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Terra Mater WILD",
+      "group": "DE • Doku & Wissen",
+      "tvg_id": "TerraMaterWILD.de",
+      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/terramaterwild_white.png",
+      "match": [
+        "^terra\\s*mater\\b"
+      ],
+      "urls": [
+        "https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Welt der Wunder TV",
+      "group": "DE • Doku & Wissen",
+      "tvg_id": "WeltderWunderTV.de",
+      "logo": "https://i.imgur.com/DLXssJe.png",
+      "match": [
+        "^welt\\s*der\\s*wunder\\b"
+      ],
+      "urls": [
+        "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Dokusat",
+      "group": "DE • Doku & Wissen",
+      "tvg_id": "Dokusat.de",
+      "logo": "https://i.imgur.com/GadfTwF.png",
+      "match": [
+        "^dokusat\\b"
+      ],
+      "urls": [
+        "https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "RiC",
+      "group": "DE • Doku & Wissen",
+      "tvg_id": "RiC.de",
+      "logo": "https://i.imgur.com/4wMZ8Em.png",
+      "match": [
+        "^ric\\b"
+      ],
+      "urls": [
+        "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Bild TV HD",
+      "group": "DE • Nachrichten",
+      "tvg_id": "BildTV.de",
+      "logo": "",
+      "match": [
+        "^bild\\s*tv\\b"
+      ],
+      "urls": [
+        "https://bild.personalstream.tv/v1/master.m3u8"
+      ]
+    },
+    {
+      "title": "Euronews Deutsch",
+      "group": "DE • Nachrichten",
+      "tvg_id": "Euronews.de",
+      "logo": "",
+      "match": [
+        "^euronews\\b"
+      ],
+      "urls": [
+        "https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8"
+      ]
+    },
+    {
+      "title": "More Than Sports TV",
+      "group": "DE • Sport",
+      "tvg_id": "MoreThanSportsTV.de",
+      "logo": "https://i.imgur.com/SLrjImc.png",
+      "match": [
+        "^more\\s*than\\s*sports\\b"
+      ],
+      "urls": [
+        "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Motorvision+",
+      "group": "DE • Sport",
+      "tvg_id": "Motorvision.de",
+      "logo": "https://i.imgur.com/v4kj8pI.png",
+      "match": [
+        "^motorvision\\b"
+      ],
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "World of Free Sports",
+      "group": "DE • Sport",
+      "tvg_id": "WorldofFreeSports.de",
+      "logo": "",
+      "match": [
+        "^world\\s*of\\s*free\\s*sports\\b"
+      ],
+      "urls": [
+        "https://amg01866-amg01866c6-amgplt0201.playout.now3.amagi.tv/1080p-de/index.m3u8"
+      ]
+    },
+    {
+      "title": "SPORTDIGITAL FREE HD",
+      "group": "DE • Sport",
+      "tvg_id": "Sportdigital.de",
+      "logo": "",
+      "match": [
+        "^sportdigital\\b"
+      ],
+      "urls": [
+        "https://jmp2.uk/stvp-DEAJ0500429A"
+      ]
+    },
+    {
+      "title": "Red Bull TV DE",
+      "group": "AT • Österreich",
+      "tvg_id": "RedBullTV.de",
+      "logo": "",
+      "match": [
+        "^red\\s*bull\\s*tv\\b"
+      ],
+      "urls": [
+        "https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-east-1.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8",
+        "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Deluxe Music HD",
+      "group": "DE • Musik",
+      "tvg_id": "DeluxeMusic.de",
+      "logo": "https://i.imgur.com/HimuPPb.png",
+      "match": [
+        "^deluxe\\s*music\\b"
+      ],
+      "urls": [
+        "https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8"
+      ]
+    },
+    {
+      "title": "Deluxe Dance",
+      "group": "DE • Musik",
+      "tvg_id": "DeluxeDance.de",
+      "logo": "https://i.imgur.com/Qu7t15Y.png",
+      "match": [
+        "^deluxe\\s*dance\\b"
+      ],
+      "urls": [
+        "https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8"
+      ]
+    },
+    {
+      "title": "Deluxe Rap",
+      "group": "DE • Musik",
+      "tvg_id": "DeluxeRap.de",
+      "logo": "https://i.imgur.com/s3h67hx.png",
+      "match": [
+        "^deluxe\\s*rap\\b"
+      ],
+      "urls": [
+        "https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8"
+      ]
+    },
+    {
+      "title": "Deluxe Lounge",
+      "group": "DE • Musik",
+      "tvg_id": "DeluxeLounge.de",
+      "logo": "https://i.imgur.com/pgCA35z.png",
+      "match": [
+        "^deluxe\\s*lounge\\b"
+      ],
+      "urls": [
+        "https://jmp2.uk/stvp-CHAJ0500413A"
+      ]
+    },
+    {
+      "title": "lilo.TV",
+      "group": "DE • Musik",
+      "tvg_id": "liloTV.de",
+      "logo": "",
+      "match": [
+        "^lilo\\.?tv\\b",
+        "^volksmusik\\b"
+      ],
+      "urls": [
+        "https://muc2.iptv-playoutcenter.de/volksmusik/volksmusik-sat1/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "Bibel TV",
+      "group": "DE • Religion & Lifestyle",
+      "tvg_id": "BibelTV.de",
+      "logo": "https://i.imgur.com/RLwmrk3.png",
+      "match": [
+        "^bibel\\s*tv\\b"
+      ],
+      "urls": [
+        "https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/bibeltv01/bibeltv01.stream_1/chunks.m3u8",
+        "https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_all/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "K-TV",
+      "group": "DE • Religion & Lifestyle",
+      "tvg_id": "KTV.de",
+      "logo": "https://i.imgur.com/2Fhbmdk.png",
+      "match": [
+        "^k[-\\s]*tv\\b"
+      ],
+      "urls": [
+        "https://streamcdnm1-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b3392000.m3u8"
+      ]
+    },
+    {
+      "title": "ORF 1 HD",
+      "group": "AT • Österreich",
+      "tvg_id": "ORF1.at",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/ORF_1_2019.svg",
+      "match": [
+        "^orf\\s*1\\b"
+      ],
+      "urls": [
+        "https://test02.mdn.ors.at/orf/orf1/qxa/manifest.m3u8"
+      ]
+    },
+    {
+      "title": "ORF 2 HD",
+      "group": "AT • Österreich",
+      "tvg_id": "ORF2.at",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e7/ORF2_logo_n.svg",
+      "match": [
+        "^orf\\s*2\\b"
+      ],
+      "urls": [
+        "http://88.212.7.14/live/test_orf_zwei_tizen/playlist.m3u8",
+        "https://orf2-247.mdn.ors.at/orf/orf2/qxa-247/manifest.m3u8"
+      ]
+    },
+    {
+      "title": "ORF III HD",
+      "group": "AT • Österreich",
+      "tvg_id": "ORFIII.at",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/ORF_III_Logo_Monochrom.svg/960px-ORF_III_Logo_Monochrom.svg.png",
+      "match": [
+        "^orf\\s*(?:iii|3)\\b"
+      ],
+      "urls": [
+        "https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8"
+      ]
+    },
+    {
+      "title": "ORF Sport+",
+      "group": "AT • Sport",
+      "tvg_id": "ORFSportPlus.at",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ORF_Sport%2B.svg/960px-ORF_Sport%2B.svg.png",
+      "match": [
+        "^orf\\s*sport\\+?\\b"
+      ],
+      "urls": [
+        "https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8"
+      ]
+    },
+    {
+      "title": "SRF info HD",
+      "group": "CH • Schweiz",
+      "tvg_id": "SRFinfo.ch",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_SRF_info.svg/960px-Logo_SRF_info.svg.png",
+      "match": [
+        "^srf\\s*info\\b"
+      ],
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "wetter.tv HD",
+      "group": "CH • Schweiz",
+      "tvg_id": "Meteonews.ch",
+      "logo": "https://i.imgur.com/YtYhbJD.png",
+      "match": [
+        "^wetter\\.?tv\\b",
+        "^meteonews\\b"
+      ],
+      "urls": [
+        "https://streaming.meteonews.net/hls/stream.m3u8"
+      ]
+    },
+    {
+      "title": "Die Neue Zeit TV",
+      "group": "CH • Schweiz",
+      "tvg_id": "DieNeueZeit.ch",
+      "logo": "",
+      "match": [
+        "^die neue zeit\\b"
+      ],
+      "urls": [
+        "https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/manifest.m3u8",
+        "https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8"
+      ]
+    },
+    {
+      "title": "TeleTop",
+      "group": "CH • Schweiz",
+      "tvg_id": "TeleTop.ch",
+      "logo": "https://i.imgur.com/UTpajXB.png",
+      "match": [
+        "^teletop\\b"
+      ],
+      "urls": [
+        "https://teletop.vedge.infomaniak.com/livecast/ik:teletop/manifest.m3u8"
+      ]
+    },
+    {
+      "title": "TeleBasel HD",
+      "group": "CH • Schweiz",
+      "tvg_id": "TeleBasel.ch",
+      "logo": "",
+      "match": [
+        "^teleb(?:a|e)sel\\b"
+      ],
+      "urls": [
+        "https://tb-simplex-cdn-live.akamaized.net/smsla-o-1080-720-360/ngrp:simplex-live-srt-49166.stream_all/manifest.m3u8"
+      ]
+    },
+    {
+      "title": "QS24.TV",
+      "group": "CH • Schweiz",
+      "tvg_id": "QS24.ch",
+      "logo": "",
+      "match": [
+        "^qs\\s*24\\b"
+      ],
+      "urls": [
+        "https://sdn-global-live-streaming-packager-cache.3qsdn.com/126101/126101_264_live.m3u8"
+      ]
+    }
+  ]
+}
