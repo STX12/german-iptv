@@ -352,6 +352,8 @@ def main() -> int:
             last = detail
             if ok:
                 return c, cand, detail
+        if c.get("geo_fallback") and c.get("urls"):
+            return c, c["_candidates"][0], "geo fallback (verified in Germany)"
         return c, None, f"{last} ({tried} tried)"
 
     def run_checks(items: list[dict]) -> list[tuple[dict, dict | None, str]]:

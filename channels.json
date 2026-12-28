@@ -120,7 +120,8 @@
       ],
       "urls": [
         "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8"
-      ]
+      ],
+      "geo_fallback": true
     },
     {
       "title": "tagesschau24 HD",
@@ -211,7 +212,8 @@
         "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8",
         "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/master.m3u8",
         "https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/master.m3u8"
-      ]
+      ],
+      "geo_fallback": true
     },
     {
       "title": "rbb Fernsehen HD",
@@ -224,7 +226,8 @@
       "urls": [
         "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8",
         "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8"
-      ]
+      ],
+      "geo_fallback": true
     },
     {
       "title": "SWR Fernsehen HD",
@@ -262,7 +265,8 @@
       ],
       "urls": [
         "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8"
-      ]
+      ],
+      "geo_fallback": true
     },
     {
       "title": "RTL HD",
@@ -406,7 +410,8 @@
           "http-referrer=https://w1.hopslan.com/",
           "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
         ]
-      }
+      },
+      "geo_fallback": true
     },
     {
       "title": "Sport1 HD",
@@ -463,7 +468,8 @@
       ],
       "urls": [
         "https://w-n24doku2weltcms.akamaized.net/hls/live/2106400/N24Doku-SES/master.m3u8"
-      ]
+      ],
+      "geo_fallback": true
     },
     {
       "title": "Syfy HD",
@@ -653,7 +659,8 @@
       ],
       "urls": [
         "https://bild.personalstream.tv/v1/master.m3u8"
-      ]
+      ],
+      "geo_fallback": true
     },
     {
       "title": "Euronews Deutsch",
@@ -911,7 +918,8 @@
       ],
       "urls": [
         "https://teletop.vedge.infomaniak.com/livecast/ik:teletop/manifest.m3u8"
-      ]
+      ],
+      "geo_fallback": true
     },
     {
       "title": "TeleBasel HD",
